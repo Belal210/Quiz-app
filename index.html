@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="./images/Quiz-Image.png" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <title>Quiz App</title>
+  </head>
+
+  <body>
+    <div
+      class="min-vh-100 d-flex flex-column justify-content-center align-items-center"
+    >
+      <div class="heading mb-4">
+        <h1 class="mb-0 text-black bg-white rounded-3 p-3">Quiz App</h1>
+      </div>
+      <div class="container">
+        <div class="row">
+          <form
+            class="d-block start-quiz d-block col-lg-8 offset-lg-2 d-flex flex-column gap-3"
+            id="quizOptions"
+          >
+            <div class="form-floating">
+              <select
+                class="form-select"
+                id="categoryMenu"
+                aria-label="category Select"
+              >
+                <option selected value="">Any Category</option>
+                <option value="9">General Knowledge</option>
+                <option value="27">Animals</option>
+                <option value="19">Science: Mathematics</option>
+                <option value="18">Science: Computers</option>
+                <option value="22">Geography</option>
+              </select>
+              <label for="categoryMenu">Choose Category</label>
+            </div>
+
+            <div class="form-floating">
+              <select
+                class="form-select"
+                id="difficultyOptions"
+                aria-label="difficulty Select"
+              >
+                <option selected value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+              </select>
+              <label for="difficultyOptions">Choose Difficulty Level</label>
+            </div>
+
+            <div class="form-floating">
+              <input
+                type="number"
+                class="form-control"
+                id="questionsNumber"
+                placeholder="Number of Questions"
+              />
+              <label for="QuestionsNumber">Number of Questions</label>
+            </div>
+
+            <button type="button" class="btn btn-start" id="startQuiz">
+              Start
+            </button>
+          </form>
+          <div
+            id="myData"
+            class="d-none bg-white shadow-lg col-lg-6 offset-lg-3 p-4 rounded-3 d-flex flex-column justify-content-center align-items-center gap-3"
+          >
+            <!-- <div class="w-100 d-flex justify-content-between">
+              <span class="h5 btn-category">General</span>
+              <span class="h5 btn-questions"> 0 of 8</span>
+            </div>
+            <h2 class="text-capitalize h4 text-center">What's Your Name?</h2>
+            <ul
+              class="choices w-100 list-unstyled m-0 d-flex flex-wrap text-center"
+            >
+              <li>Question 1</li>
+              <li>Question 2</li>
+              <li>Question 3</li>
+              <li>Question 4</li>
+            </ul>
+
+            <h2 class="text-capitalize text-center score-color w-100 fw-bold">
+              <i class="bi bi-emoji-laughing"></i> Score :0
+            </h2> -->
+          </div>
+          <div
+            id="finish"
+            class="d-none question bg-white shadow-lg col-lg-12 p-4 rounded-3 d-flex flex-column justify-content-center align-items-center gap-3"
+          >
+            <!-- <h2 class="mb-0">Congratulations 🤩🥳 your score is 10 of 10</h2>
+            <button id="tryBtn" class="again btn btn-try-again rounded-pill">
+              <i class="bi bi-arrow-repeat"></i> Try Again
+            </button> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
